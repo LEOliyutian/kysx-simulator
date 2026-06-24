@@ -1,0 +1,8 @@
+.DS_Store
+.godot/
+*.log
+assets-bundles/
+assets/mount_hood_south_usgs.pdf
+Songti.ttc
+fonts/noto-sc/*.otf
+fonts/noto-sc/*.otf.import
